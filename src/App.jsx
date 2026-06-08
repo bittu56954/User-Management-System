@@ -43,27 +43,27 @@ function App() {
     }}>
       <Navbar />
       
-      {/* 100% EDGE-TO-EDGE CONTAINER */}
+     
       <div style={{ 
         width: '100%', 
-        padding: '25px 20px', // Dono sides par bas halka sa premium gap rakhne ke liye
+        padding: '25px 20px', 
         display: 'flex', 
         gap: '24px', 
         flexFlow: 'row wrap', 
         boxSizing: 'border-box'
       }}>
         
-        {/* Left Side: Form Container */}
+        
         <div style={{ flex: '1 1 350px', maxWidth: '420px', width: '100%', boxSizing: 'border-box' }}>
           <UserForm onSave={handleSaveUser} editingUser={editingUser} setEditingUser={setEditingUser} />
         </div>
 
-        {/* Right Side: Search Box & Table List */}
+       
         <div style={{ flex: '3 1 700px', minWidth: '0', width: '100%', boxSizing: 'border-box' }}> 
           
           <input 
             type="text" 
-            placeholder="🔍 Name se search karein..." 
+            placeholder="🔍 search name..." 
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             style={{ 

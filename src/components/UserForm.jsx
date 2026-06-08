@@ -19,7 +19,7 @@ function UserForm({ onSave, editingUser, setEditingUser }) {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (!name || !email) return alert("Bhai, saari fields bharo!");
+    if (!name || !email) return alert("All Full filled!");
     onSave({ name, email, role });
     setName('');
     setEmail('');

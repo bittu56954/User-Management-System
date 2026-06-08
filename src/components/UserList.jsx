@@ -12,7 +12,7 @@ function UserList({ users, onDelete, onEdit }) {
       color: color,
       padding: '5px 10px',
       borderRadius: '6px',
-      fontSize: '12px',
+      fontSize: '12px', 
       fontWeight: 'bold',
       display: 'inline-block'
     };
@@ -30,10 +30,10 @@ function UserList({ users, onDelete, onEdit }) {
       <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', minWidth: '650px' }}>
         <thead>
           <tr style={{ backgroundColor: '#f1f2f6', color: '#2f3640', fontSize: '15px', borderBottom: '2px solid #edf2f7' }}>
-            <th style={{ padding: '16px 20px' }}>Naam</th>
-            <th style={{ padding: '16px 20px' }}>Email</th>
-            <th style={{ padding: '16px 20px' }}>Role</th>
-            <th style={{ padding: '16px 20px', textAlign: 'center' }}>Actions</th>
+            <th style={{ padding: '16px 20px' }}>Name : </th>
+            <th style={{ padding: '16px 20px' }}>Email : </th>
+            <th style={{ padding: '16px 20px' }}>Role : </th>
+            <th style={{ padding: '16px 20px', textAlign: 'center' }}>Actions :</th>
           </tr>
         </thead>
         <tbody style={{ fontSize: '15px' }}>
