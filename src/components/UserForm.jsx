@@ -27,37 +27,37 @@ function UserForm({ onSave, editingUser, setEditingUser }) {
   };
 
   return (
-    <div style={{ backgroundColor: 'white', padding: '20px', borderRadius: '10px', boxShadow: '0 4px 10px rgba(0,0,0,0.05)', boxSizing: 'border-box' }}>
-      <h3 style={{ marginTop: 0, color: '#2f3640', borderBottom: '2px solid #00a8ff', paddingBottom: '10px', fontSize: '18px' }}>
-        {editingUser ? '✏️ Edit User Details' : '➕ Naya User Jodein'}
+    <div style={{ backgroundColor: 'white', padding: '26px 20px', borderRadius: '12px', boxShadow: '0 4px 20px rgba(0,0,0,0.06)', boxSizing: 'border-box', textAlign: 'center', width: '100%' }}>
+      <h3 style={{ marginTop: 0, color: '#2f3640', borderBottom: '3px solid #00a8ff', paddingBottom: '12px', fontSize: '20px', fontWeight: 'bold' }}>
+        {editingUser ? '✏️ Edit User Details' : '➕ New User Add'}
       </h3>
       
-      <form onSubmit={handleSubmit}>
-        <div style={{ marginBottom: '12px' }}>
-          <label style={{ display: 'block', marginBottom: '5px', fontWeight: 'bold', fontSize: '13px' }}>Poora Naam</label>
-          <input type="text" value={name} onChange={(e) => setName(e.target.value)} style={{ width: '100%', padding: '10px', borderRadius: '5px', border: '1px solid #dcdde1', boxSizing: 'border-box', fontSize: '14px' }} />
+      <form onSubmit={handleSubmit} style={{ textAlign: 'left' }}>
+        <div style={{ marginBottom: '16px' }}>
+          <label style={{ display: 'block', marginBottom: '6px', fontWeight: 'bold', fontSize: '14px', color: '#57606f' }}>Full Name</label>
+          <input type="text" value={name} onChange={(e) => setName(e.target.value)} style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid #dcdde1', boxSizing: 'border-box', fontSize: '15px', outline: 'none' }} />
         </div>
 
-        <div style={{ marginBottom: '12px' }}>
-          <label style={{ display: 'block', marginBottom: '5px', fontWeight: 'bold', fontSize: '13px' }}>Email ID</label>
-          <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} style={{ width: '100%', padding: '10px', borderRadius: '5px', border: '1px solid #dcdde1', boxSizing: 'border-box', fontSize: '14px' }} />
+        <div style={{ marginBottom: '16px' }}>
+          <label style={{ display: 'block', marginBottom: '6px', fontWeight: 'bold', fontSize: '14px', color: '#57606f' }}>Email ID</label>
+          <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid #dcdde1', boxSizing: 'border-box', fontSize: '15px', outline: 'none' }} />
         </div>
 
-        <div style={{ marginBottom: '18px' }}>
-          <label style={{ display: 'block', marginBottom: '5px', fontWeight: 'bold', fontSize: '13px' }}>Role</label>
-          <select value={role} onChange={(e) => setRole(e.target.value)} style={{ width: '100%', padding: '10px', borderRadius: '5px', border: '1px solid #dcdde1', boxSizing: 'border-box', fontSize: '14px' }}>
+        <div style={{ marginBottom: '24px' }}>
+          <label style={{ display: 'block', marginBottom: '6px', fontWeight: 'bold', fontSize: '14px', color: '#57606f' }}>Role</label>
+          <select value={role} onChange={(e) => setRole(e.target.value)} style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid #dcdde1', boxSizing: 'border-box', fontSize: '15px', outline: 'none', backgroundColor: '#fff', cursor: 'pointer' }}>
             <option value="User">User</option>
             <option value="Admin">Admin</option>
             <option value="Designer">Designer</option>
           </select>
         </div>
 
-        <button type="submit" style={{ width: '100%', padding: '12px', backgroundColor: editingUser ? '#fbc531' : '#4cd137', color: 'white', border: 'none', borderRadius: '5px', fontSize: '15px', fontWeight: 'bold', cursor: 'pointer' }}>
+        <button type="submit" style={{ width: '100%', padding: '14px', backgroundColor: editingUser ? '#fbc531' : '#4cd137', color: 'white', border: 'none', borderRadius: '8px', fontSize: '16px', fontWeight: 'bold', cursor: 'pointer', boxShadow: '0 4px 12px rgba(0,0,0,0.1)' }}>
           {editingUser ? 'Update User' : 'Add User'}
         </button>
 
         {editingUser && (
-          <button type="button" onClick={() => setEditingUser(null)} style={{ width: '100%', marginTop: '8px', padding: '10px', backgroundColor: '#e1b12c', color: 'white', border: 'none', borderRadius: '5px', cursor: 'pointer', fontSize: '14px' }}>
+          <button type="button" onClick={() => setEditingUser(null)} style={{ width: '100%', marginTop: '10px', padding: '12px', backgroundColor: '#718093', color: 'white', border: 'none', borderRadius: '8px', cursor: 'pointer', fontSize: '15px', fontWeight: 'bold' }}>
             Cancel Edit
           </button>
         )}

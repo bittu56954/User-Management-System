@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import UserForm from './components/UserForm';
 import UserList from './components/UserList';
+import './App.css';
 
 function App() {
   const [users, setUsers] = useState([
@@ -31,26 +32,34 @@ function App() {
   );
 
   return (
-    <div style={{ backgroundColor: '#f5f6fa', minHeight: '100vh', fontFamily: 'Arial, sans-serif', paddingBottom: '30px' }}>
+    <div style={{ 
+      backgroundColor: '#f5f6fa', 
+      minHeight: '100vh', 
+      width: '100%',
+      fontFamily: 'Arial, sans-serif', 
+      paddingBottom: '30px',
+      margin: 0,
+      boxSizing: 'border-box'
+    }}>
       <Navbar />
       
-      {/* Responsive Main Container */}
+      {/* 100% EDGE-TO-EDGE CONTAINER */}
       <div style={{ 
-        maxWidth: '1200px', 
-        margin: '20px auto', 
-        padding: '0 15px', 
+        width: '100%', 
+        padding: '25px 20px', // Dono sides par bas halka sa premium gap rakhne ke liye
         display: 'flex', 
-        gap: '20px', 
-        flexFlow: 'row wrap' 
+        gap: '24px', 
+        flexFlow: 'row wrap', 
+        boxSizing: 'border-box'
       }}>
         
-       
-        <div style={{ flex: '1 1 320px' }}>
+        {/* Left Side: Form Container */}
+        <div style={{ flex: '1 1 350px', maxWidth: '420px', width: '100%', boxSizing: 'border-box' }}>
           <UserForm onSave={handleSaveUser} editingUser={editingUser} setEditingUser={setEditingUser} />
         </div>
 
-        
-        <div style={{ flex: '2 1 500px', minWidth: '0' }}> 
+        {/* Right Side: Search Box & Table List */}
+        <div style={{ flex: '3 1 700px', minWidth: '0', width: '100%', boxSizing: 'border-box' }}> 
           
           <input 
             type="text" 
@@ -59,13 +68,14 @@ function App() {
             onChange={(e) => setSearchQuery(e.target.value)}
             style={{ 
               width: '100%', 
-              padding: '12px 15px', 
+              padding: '14px 16px', 
               fontSize: '16px', 
               borderRadius: '8px', 
               border: '1px solid #dcdde1', 
-              marginBottom: '15px', 
+              marginBottom: '20px', 
               boxSizing: 'border-box',
-              outline: 'none'
+              outline: 'none',
+              boxShadow: '0 2px 8px rgba(0,0,0,0.02)'
             }}
           />
           
